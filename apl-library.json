@@ -1,0 +1,20 @@
+{
+  "name": "rithm",
+  "package": "rithm",
+  "version": "1.0.0",
+  "title": "مكتبة rithm للغة APL",
+  "description": "مكتبة rithm للغة APL. كلمات عربية للغة APL تلف حزمة rithm.",
+  "entry": "rithm_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rithm"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rithm"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rithm"
+}
